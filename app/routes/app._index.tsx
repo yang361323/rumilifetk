@@ -11,7 +11,7 @@ export default function Index() {
         {/* <s-paragraph> */}
         <s-unordered-list>
           <s-list-item>
-            <s-link href="https://rumilifeshop.com/" target="_blank">
+            <s-link href="https://ponotcg.shop/" target="_blank">
               Visit the website
             </s-link>
           </s-list-item>
@@ -23,14 +23,18 @@ export default function Index() {
       <s-section>
         <s-paragraph>
           <s-text>Business Name: </s-text>
-          <s-link href="https://rumilifeshop.com/" target="_blank">
+          {/* <s-link href="https://ponotcg.shop/" target="_blank">
             义乌市坤晗贸易有限公司.
+          </s-link> */}
+          <s-link href="https://ponotcg.shop/" target="_blank">
+            义乌市清畤贸易有限公司.
           </s-link>
         </s-paragraph>
         <s-paragraph>
           <s-text>Business Address: </s-text>
-          <s-link href="https://rumilifeshop.com/" target="_blank">
-            浙江省金华市义乌市佛堂镇培德路45号C1一楼
+          <s-link href="https://ponotcg.shop/" target="_blank">
+            {/* 浙江省金华市义乌市佛堂镇培德路45号C1一楼 */}
+            浙江省金华市义乌市义南工业园区（义乌硕颖电子有限公司内C1栋1楼）
           </s-link>
         </s-paragraph>
         {/* <s-paragraph>
