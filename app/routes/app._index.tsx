@@ -1,12 +1,12 @@
 export default function Index() {
   return (
-    <s-page heading="Rumilife Information">
+    <s-page heading="PONO Information">
       <s-button slot="primary-action">Edit</s-button>
 
       <s-heading>Store</s-heading>
       <s-section>
         <s-paragraph>
-          <s-text>Rumilife</s-text>
+          <s-text>PONO</s-text>
         </s-paragraph>
         {/* <s-paragraph> */}
         <s-unordered-list>

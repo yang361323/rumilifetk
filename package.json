@@ -1,5 +1,5 @@
 {
-  "name": "rumilifetk",
+  "name": "PONO",
   "private": true,
   "scripts": {
     "build": "react-router build",
