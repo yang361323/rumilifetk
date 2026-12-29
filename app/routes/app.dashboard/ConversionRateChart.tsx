@@ -2,18 +2,18 @@
 import { REchartsLine } from "@/components/R";
 
 const conversionData = [
-  { date: "2025-12", value: 1.72 },
-  { date: "2026-01", value: 2.37 },
-  { date: "2026-02", value: 2.39 },
-  { date: "2026-03", value: 2.38 },
-  { date: "2026-04", value: 2.36 },
-  { date: "2026-05", value: 2.32 },
-  { date: "2026-06", value: 2.29 },
-  { date: "2026-07", value: 2.31 },
-  { date: "2026-08", value: 2.39 },
-  { date: "2026-09", value: 2.42 },
-  { date: "2026-10", value: 2.27 },
-  { date: "2026-11", value: 2.01 },
+  { date: "2025-12", value: 10.14 },
+  { date: "2026-01", value: 9.66 },
+  { date: "2026-02", value: 9.89 },
+  { date: "2026-03", value: 10.14 },
+  { date: "2026-04", value: 10.09 },
+  { date: "2026-05", value: 9.89 },
+  { date: "2026-06", value: 10.06 },
+  { date: "2026-07", value: 9.89 },
+  { date: "2026-08", value: 10.05 },
+  { date: "2026-09", value: 10.11 },
+  { date: "2026-10", value: 10.22 },
+  { date: "2026-11", value: 10.37 }
 ];
 
 export default function ConversionRateChart() {

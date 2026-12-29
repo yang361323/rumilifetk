@@ -2,11 +2,11 @@
 import { REchartsPie } from "@/components/R";
 
 const channelData = [
-  { name: "Online Store", value: 12456789.32, color: "#13ACF0" },
-  { name: "POS", value: 3245678.45, color: "#FFB347" },
-  { name: "Facebook", value: 1567890.23, color: "#4CAF50" },
-  { name: "Instagram", value: 897000.49, color: "#9C27B0" },
-  { name: "TikTok", value: 600000.0, color: "#FF5722" },
+  { name: "Online Store", value: 2752089.22, color: "#13ACF0" },
+  { name: "POS", value: 9173630.74, color: "#FFB347" },
+  { name: "Facebook", value: 550417.84, color: "#4CAF50" },
+  { name: "Instagram", value: 366945.23, color: "#9C27B0" },
+  { name: "TikTok", value: 5504178.44, color: "#FF5722" },
 ];
 
 export default function ChannelSalesPie() {

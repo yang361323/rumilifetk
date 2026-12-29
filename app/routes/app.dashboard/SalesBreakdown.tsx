@@ -11,14 +11,14 @@ interface SalesBreakdownItem {
 const SalesBreakdown: React.FC = () => {
   // export default function SalesBreakdown() {
   const breakdownItems: SalesBreakdownItem[] = [
-    { title: "毛销售额", value: "US$18767358.49" },
-    { title: "折扣", value: "-US$846407.87" },
-    { title: "退货", value: "-US$1066006.47" },
-    { title: "净销售额", value: "US$16854944.15" },
-    { title: "运费", value: "US$2466577.25" },
-    { title: "退货费", value: "US$0.00" },
-    { title: "税款", value: "US$0.00" },
-    { title: "总销售额", value: "US$18767358.49" },
+    { title: "毛销售额", value: "US$18347261.47" },
+    { title: "折扣", value: "-US$1209321.17" },
+    { title: "退货", value: "-US$746435.13" },
+    { title: "净销售额", value: "US$16391505.17" },
+    { title: "运费", value: "US$1521130.00" },
+    { title: "退货费", value: "US$87774.30" },
+    { title: "税款", value: "US$1454431.90" },
+    { title: "总销售额", value: "US$18347261.47" },
   ];
 
   return (

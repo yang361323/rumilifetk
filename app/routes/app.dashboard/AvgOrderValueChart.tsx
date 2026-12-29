@@ -2,18 +2,18 @@
 import { REchartsLine } from "@/components/R";
 
 const avgOrderData = [
-  { date: "2025-12", value: 52.8 },
-  { date: "2026-01", value: 44.75 },
-  { date: "2026-02", value: 46.15 },
-  { date: "2026-03", value: 43.8 },
-  { date: "2026-04", value: 45.6 },
-  { date: "2026-05", value: 47.4 },
-  { date: "2026-06", value: 48.25 },
-  { date: "2026-07", value: 49.1 },
-  { date: "2026-08", value: 47.85 },
-  { date: "2026-09", value: 46.7 },
-  { date: "2026-10", value: 48.55 },
-  { date: "2026-11", value: 51.15 },
+  { date: "2025-12", value: 98.75 },
+  { date: "2026-01", value: 91.20 },
+  { date: "2026-02", value: 89.65 },
+  { date: "2026-03", value: 93.40 },
+  { date: "2026-04", value: 95.12 },
+  { date: "2026-05", value: 97.35 },
+  { date: "2026-06", value: 98.28 },
+  { date: "2026-07", value: 99.70 },
+  { date: "2026-08", value: 94.50 },
+  { date: "2026-09", value: 99.25 },
+  { date: "2026-10", value: 106.80 },
+  { date: "2026-11", value: 109.60 }
 ];
 
 export default function AvgOrderValueChart() {

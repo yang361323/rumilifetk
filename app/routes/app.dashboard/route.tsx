@@ -22,63 +22,75 @@ export const links: LinksFunction = () => {
 }
 
 const grossSalesTrend: dashboardProps[] = [
-  { date: "2025-12", value: 1489226.54 },
-  { date: "2026-01", value: 1245678.23 },
-  { date: "2026-02", value: 1189234.66 },
-  { date: "2026-03", value: 1456789.52 },
-  { date: "2026-04", value: 1523456.28 },
-  { date: "2026-05", value: 1678901.98 },
-  { date: "2026-06", value: 1734567.56 },
-  { date: "2026-07", value: 1823456.44 },
-  { date: "2026-08", value: 1756789.56 },
-  { date: "2026-09", value: 1645678.82 },
-  { date: "2026-10", value: 1589012.43 },
-  { date: "2026-11", value: 1634567.95 },
+  // { date: "2025-12", value: 1489226.54 },
+  // { date: "2026-01", value: 1245678.23 },
+  // { date: "2026-02", value: 1189234.66 },
+  // { date: "2026-03", value: 1456789.52 },
+  // { date: "2026-04", value: 1523456.28 },
+  // { date: "2026-05", value: 1678901.98 },
+  // { date: "2026-06", value: 1734567.56 },
+  // { date: "2026-07", value: 1823456.44 },
+  // { date: "2026-08", value: 1756789.56 },
+  // { date: "2026-09", value: 1645678.82 },
+  // { date: "2026-10", value: 1589012.43 },
+  // { date: "2026-11", value: 1634567.95 },
+  { date: "2025-12", value: 1642735.92 },
+  { date: "2026-01", value: 1203572.46 },
+  { date: "2026-02", value: 1136824.71 },
+  { date: "2026-03", value: 1297364.28 },
+  { date: "2026-04", value: 1386247.53 },
+  { date: "2026-05", value: 1497352.64 },
+  { date: "2026-06", value: 1548273.19 },
+  { date: "2026-07", value: 1609437.82 },
+  { date: "2026-08", value: 1567283.45 },
+  { date: "2026-09", value: 1624835.77 },
+  { date: "2026-10", value: 1743628.91 },
+  { date: "2026-11", value: 2039704.79 }
 ];
 
 const returningCustomerTrend: dashboardProps[] = [
-  { date: "2025-12", value: 5.45 },
-  { date: "2026-01", value: 4.8 },
-  { date: "2026-02", value: 5.1 },
-  { date: "2026-03", value: 5.3 },
-  { date: "2026-04", value: 5.5 },
-  { date: "2026-05", value: 5.6 },
-  { date: "2026-06", value: 5.8 },
-  { date: "2026-07", value: 5.9 },
-  { date: "2026-08", value: 5.7 },
-  { date: "2026-09", value: 5.5 },
-  { date: "2026-10", value: 5.4 },
-  { date: "2026-11", value: 5.6 },
+  { date: "2025-12", value: 12.3 },
+  { date: "2026-01", value: 14.6 },
+  { date: "2026-02", value: 14.9 },
+  { date: "2026-03", value: 13.7 },
+  { date: "2026-04", value: 13.1 },
+  { date: "2026-05", value: 12.6 },
+  { date: "2026-06", value: 12.1 },
+  { date: "2026-07", value: 11.8 },
+  { date: "2026-08", value: 12.5 },
+  { date: "2026-09", value: 11.4 },
+  { date: "2026-10", value: 10.5 },
+  { date: "2026-11", value: 10.2 }
 ];
 
 const shippedOrdersTrend: dashboardProps[] = [
-  { date: "2025-12", value: 876 },
-  { date: "2026-01", value: 522 },
-  { date: "2026-02", value: 488 },
-  { date: "2026-03", value: 616 },
-  { date: "2026-04", value: 654 },
-  { date: "2026-05", value: 728 },
-  { date: "2026-06", value: 767 },
-  { date: "2026-07", value: 796 },
-  { date: "2026-08", value: 736 },
-  { date: "2026-09", value: 689 },
-  { date: "2026-10", value: 705 },
-  { date: "2026-11", value: 814 },
+  { date: "2025-12", value: 16635 },
+  { date: "2026-01", value: 13197 },
+  { date: "2026-02", value: 12681 },
+  { date: "2026-03", value: 13890 },
+  { date: "2026-04", value: 14574 },
+  { date: "2026-05", value: 15381 },
+  { date: "2026-06", value: 15754 },
+  { date: "2026-07", value: 16143 },
+  { date: "2026-08", value: 16585 },
+  { date: "2026-09", value: 16371 },
+  { date: "2026-10", value: 16326 },
+  { date: "2026-11", value: 18610 }
 ];
 
-const ordersTrend: dashboardProps[] = [
-  { date: "2025-12", value: 940 },
-  { date: "2026-01", value: 582 },
-  { date: "2026-02", value: 544 },
-  { date: "2026-03", value: 676 },
-  { date: "2026-04", value: 717 },
-  { date: "2026-05", value: 784 },
-  { date: "2026-06", value: 823 },
-  { date: "2026-07", value: 859 },
-  { date: "2026-08", value: 791 },
-  { date: "2026-09", value: 722 },
-  { date: "2026-10", value: 765 },
-  { date: "2026-11", value: 848 },
+const CancelledOrderTrend: dashboardProps[] = [
+  { date: "2025-12", value: 160 },
+  { date: "2026-01", value: 106 },
+  { date: "2026-02", value: 101 },
+  { date: "2026-03", value: 132 },
+  { date: "2026-04", value: 146 },
+  { date: "2026-05", value: 154 },
+  { date: "2026-06", value: 165 },
+  { date: "2026-07", value: 169 },
+  { date: "2026-08", value: 166 },
+  { date: "2026-09", value: 172 },
+  { date: "2026-10", value: 196 },
+  { date: "2026-11", value: 223 }
 ];
 export default function Dashboard() {
   function sumTotal(arr: dashboardProps[]) {
@@ -91,10 +103,10 @@ export default function Dashboard() {
 
       {/* 第一行：四个卡片 */}
       <div className="row row-1">
-        <DashboardCard title="毛销售额" value={`US$ ${sumTotal(grossSalesTrend)}`} trendData={grossSalesTrend} />
+        <DashboardCard title="销售额" value={`US$ ${sumTotal(grossSalesTrend)}`} trendData={grossSalesTrend} />
         <DashboardCard title="回头客率" value="5.95%" trendData={returningCustomerTrend} unit="%" />
         <DashboardCard title="已发货订单" value={sumTotal(shippedOrdersTrend)} trendData={shippedOrdersTrend} />
-        <DashboardCard title="订单" value={sumTotal(ordersTrend)} trendData={ordersTrend} />
+        <DashboardCard title="已取消订单" value={sumTotal(CancelledOrderTrend)} trendData={CancelledOrderTrend} />
       </div>
 
       {/* 第二行：左侧大图 + 右侧细分 */}
